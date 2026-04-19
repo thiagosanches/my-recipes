@@ -25,5 +25,18 @@
     },
     "maui.configuration.androidSdkPreferredPath": "/home/thiago/Android/Sdk",
     "maui.configuration.javaSdkPreferredPath": "/usr/lib/jvm/java-11-openjdk-amd64",
-    "window.confirmSaveUntitledWorkspace": false
+    "window.confirmSaveUntitledWorkspace": false,
+    "debug.javascript.autoAttachFilter": "onlyWithFlag",
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "chat.viewSessions.enabled": false,
+    "workbench.colorTheme": "Visual Studio Dark",
+    "chat.tools.urls.autoApprove": {
+        "https://code.visualstudio.com": true,
+        "https://github.com/microsoft/vscode/wiki/*": true,
+        "https://docs.browser-use.com": {
+            "approveRequest": true,
+            "approveResponse": false
+        }
+    }
 }
