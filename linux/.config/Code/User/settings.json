@@ -29,7 +29,6 @@
     "debug.javascript.autoAttachFilter": "onlyWithFlag",
     "github.copilot.nextEditSuggestions.enabled": true,
     "workbench.secondarySideBar.defaultVisibility": "hidden",
-    "chat.viewSessions.enabled": false,
     "workbench.colorTheme": "Visual Studio Dark",
     "chat.tools.urls.autoApprove": {
         "https://code.visualstudio.com": true,
@@ -38,5 +37,7 @@
             "approveRequest": true,
             "approveResponse": false
         }
-    }
+    },
+    "chat.viewSessions.orientation": "stacked",
+    "security.workspace.trust.enabled": false
 }

@@ -32,16 +32,18 @@ sudo apt install -y \
 	locate \
 	pcmanfm \
 	acpi \
-	libnotify-bin keepassxc \
-	lxappearance gtk-chtheme \
+	libnotify-bin \
+	keepassxc \
+	lxappearance \
+	gtk-chtheme \
 	ansible \
 	jq \
 	meld \
 	p7zip \
-	xscreensaver xscreensaver-data-extra xscreensaver-gl-extra \
 	remmina remmina-plugin-rdp remmina-plugin-secret remmina-plugin-spice \
+	xprintidle \
 	qt5ct \
-	pavucontrol vim
+	pavucontrol vim 
 
 # install awslcli:
 # https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2-linux.html
