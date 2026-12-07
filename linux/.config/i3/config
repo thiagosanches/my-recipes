@@ -33,6 +33,10 @@ exec --no-startup-id compton -b
 # Turn off xscreensaver (x11) (avoids that issue with the screen getting blank/white).
 exec --no-startup-id xset s off
 
+# Keyboard layout & Mouse Acelleration
+exec_always --no-startup-id setxkbmap us -variant intl
+exec_always --no-startup-id xinput --set-prop "Logitech M510" "libinput Accel Speed" 0.7
+
 # Enable DPMS
 exec --no-startup-id xset +dpms
 
