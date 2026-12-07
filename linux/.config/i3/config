@@ -34,8 +34,10 @@ exec --no-startup-id compton -b
 exec --no-startup-id xset s off
 
 # Keyboard layout & Mouse Acelleration
+# To check the mouse speed: xinput list-props "Logitech M510" | grep -i "accel speed"
 exec_always --no-startup-id setxkbmap us -variant intl
 exec_always --no-startup-id xinput --set-prop "Logitech M510" "libinput Accel Speed" 0.7
+
 
 # Enable DPMS
 exec --no-startup-id xset +dpms
